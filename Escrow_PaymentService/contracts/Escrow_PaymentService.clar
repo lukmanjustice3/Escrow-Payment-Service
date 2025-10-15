@@ -81,7 +81,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new escrow
 (define-public (create-escrow 
     (seller principal) 
