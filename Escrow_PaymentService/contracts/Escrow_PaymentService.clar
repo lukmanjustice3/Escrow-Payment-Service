@@ -173,7 +173,6 @@
         (ok true)
     )
 )
-
 ;; Raise dispute (either party can dispute)
 (define-public (raise-dispute (escrow-id uint))
     (let 
