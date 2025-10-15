@@ -116,7 +116,6 @@
         (ok escrow-id)
     )
 )
-
 ;; Release funds to seller (buyer confirms delivery)
 (define-public (release-funds (escrow-id uint))
     (let 
