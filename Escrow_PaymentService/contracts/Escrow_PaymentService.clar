@@ -147,7 +147,6 @@
         (ok true)
     )
 )
-
 ;; Refund to buyer (seller cancels or fails to deliver)
 (define-public (refund-buyer (escrow-id uint))
     (let 
