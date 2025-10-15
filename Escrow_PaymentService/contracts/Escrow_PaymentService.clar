@@ -195,7 +195,6 @@
         (ok true)
     )
 )
-
 ;; Resolve dispute (arbiter decides who gets the funds)
 (define-public (resolve-dispute (escrow-id uint) (release-to-seller bool))
     (let 
